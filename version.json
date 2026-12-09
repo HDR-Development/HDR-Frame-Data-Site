@@ -1,0 +1,16 @@
+{
+  "channels": {
+    "beta": {
+      "version": "v0.50.12",
+      "fighters": 89,
+      "hdr_overridden": 3948,
+      "moves": 10107
+    },
+    "prerelease": {
+      "version": "v0.50.12",
+      "fighters": 89,
+      "hdr_overridden": 3948,
+      "moves": 10107
+    }
+  }
+}
